@@ -2,6 +2,8 @@
 
 An end-to-end AI healthcare capstone combining XGBoost patient-vital risk prediction, MobileNetV2 multi-label Chest X-Ray classification, Clinical NLP for physician notes, and automated medical report generation via CrewAI and Google Gemini.
 
+Live Here : https://aihealthassistantchestxray.streamlit.app/
+
 ---
 
 ## 🌟 Key Features
