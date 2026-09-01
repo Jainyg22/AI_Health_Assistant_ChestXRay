@@ -1,0 +1,14 @@
+{
+    "Random Forest": {
+        "Accuracy": 0.8817,
+        "Precision": 0.8877,
+        "Recall": 0.8817,
+        "F1 Score": 0.8832
+    },
+    "XGBoost": {
+        "Accuracy": 0.9011,
+        "Precision": 0.9046,
+        "Recall": 0.9011,
+        "F1 Score": 0.902
+    }
+}

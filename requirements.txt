@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+matplotlib
+scikit-learn
+xgboost
+tensorflow
+opencv-python-headless
+Pillow
+joblib
+crewai
+python-dotenv
+google-genai
+litellm

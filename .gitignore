@@ -1,0 +1,34 @@
+# Environment & Secrets (NEVER push to GitHub)
+.env
+*.env
+
+# Hand-off documents & raw docs
+*.docx
+*.pdf
+
+# Heavy Raw Images (Exceeds GitHub limits)
+data/images/
+*.png
+*.jpg
+*.jpeg
+
+# Python Bytecode & Virtual Envs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+ENV/
+
+# Scratch & One-off Test Scripts
+check.py
+test_crewai.py
+test_all_scenarios.py
+
+# System & IDE files
+*.log
+.DS_Store
+.vscode/
+.idea/
