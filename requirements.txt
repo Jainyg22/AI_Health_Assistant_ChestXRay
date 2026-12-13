@@ -12,3 +12,6 @@ crewai
 python-dotenv
 google-genai
 litellm
+shap
+spacy
+pytest

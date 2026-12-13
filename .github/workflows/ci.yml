@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install ruff
+          python -m spacy download en_core_web_sm
+
+      - name: Lint core Python modules
+        run: |
+          ruff check app.py predict.py nlp.py fusion.py explainability.py crew_agent.py report_generator.py tests/
+
+      - name: Verify basic application imports and syntax
+        run: |
+          python -m py_compile app.py predict.py nlp.py fusion.py explainability.py crew_agent.py report_generator.py
+          python -c "import nlp, fusion, report_generator, crew_agent, predict, explainability; print('Core imports OK')"
+
+      - name: Run automated unit tests
+        run: |
+          pytest tests/test_nlp.py tests/test_fusion.py tests/test_reporting.py tests/test_evaluation.py tests/test_preprocessing.py -v
+          pytest tests/test_predict.py -v

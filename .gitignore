@@ -11,24 +11,23 @@ data/images/
 *.png
 *.jpg
 *.jpeg
+!evaluation_results/plots/*.png
 
-# Python Bytecode & Virtual Envs
+# Python Bytecode, Test Cache & Virtual Envs
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+.pytest_cache/
 .venv/
 env/
 venv/
 ENV/
 
-# Scratch & One-off Test Scripts
-check.py
-test_crewai.py
-test_all_scenarios.py
-
-# System & IDE files
+# System, IDE & Local Agent Runtime Files
 *.log
 .DS_Store
 .vscode/
 .idea/
+.github/modernize/
+
